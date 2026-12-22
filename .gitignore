@@ -1,0 +1,4 @@
+# Godot's editor cache and the exported game (the exe goes into a GitHub release)
+.godot/
+build/
+*.tmp

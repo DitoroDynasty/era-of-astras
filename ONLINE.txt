@@ -1,0 +1,52 @@
+ERA OF ASTRA'S: PLAYING ONLINE
+==============================
+
+Two players. One hosts, the other joins. The host's game runs the fight.
+The game uses UDP port 24680 (you can change it in the Online screen).
+
+ON THE SAME NETWORK (LAN)
+1. Host: Main menu > Online > Host a session.
+   The first time, Windows asks whether Era of Astra's may use the network.
+   Tick "Private networks" and press Allow.
+2. The Online screen shows "Friends on your network join with: 192.168.x.x".
+3. Guest: Main menu > Online, type that address, press Join.
+4. Host: press Start a duel, or Start co-op exploring.
+
+OVER THE INTERNET
+The host's router has to let the port through. When you host, the game asks
+the router to open it by itself (UPnP). If that works, the Online screen says
+"The router opened it" and shows the address your friend should type.
+
+If the router does not answer or refuses:
+1. Find this PC's address on your network: it is shown in the Online screen
+   (192.168.x.x), or run "ipconfig" in a command prompt (IPv4 Address).
+2. Open your router's page in a browser (often http://192.168.0.1 or
+   http://192.168.1.1; the address and password are usually on a sticker on
+   the router).
+3. Find "Port forwarding" (sometimes under NAT, Virtual servers or Gaming).
+4. Add a rule: protocol UDP, external port 24680, internal port 24680,
+   internal address = this PC's address from step 1.
+5. Your friend joins with your public address: search "what is my ip" in a
+   browser on this PC.
+
+If Windows never asked about the network, or you pressed Block by mistake:
+right-click open-firewall-port.bat in this folder and choose
+"Run as administrator". It adds one rule that lets UDP port 24680 in.
+To remove it later, run in an administrator command prompt:
+  netsh advfirewall firewall delete rule name="Era of Astras"
+
+WHAT WORKS ONLINE
+- 1 v 1 duels on a city or crater map rolled by the host. Rematch from the lobby.
+- Co-op exploring in the host's world. Each of you brings your own Astra.
+  Parts and scrap go to whoever destroys a Doll. A captain becomes an Astra in
+  the hangar of whoever brings it home, by tow cable or chopper (the caller
+  pays). Your haul is banked when you go home, or when the host goes home.
+  If your Astra is destroyed, your haul is lost, as usual.
+- Both players must run the same version of the game.
+- Press Enter in a match to chat (Enter sends, Esc closes). The lobby has a
+  chat box too. Your Astra stands still while you type.
+
+GOOD TO KNOW
+- The menu does not pause the game while online.
+- The guest sees the fight a moment late, by their ping. On a LAN you will
+  not notice. Over the internet, parries are a little harder for the guest.
