@@ -13,7 +13,7 @@ Humans opened a wormhole, and an alien civilisation came through it and besieged
 
 ## Download
 
-Get **Era of Astras.exe** from the [latest release](../../releases/latest) (Windows, about 100 MB). It runs on its own; there is nothing to install. Windows may warn that the file is from an unknown publisher: choose *More info* and then *Run anyway*.
+Get **Era-of-Astras.exe** from the [latest release](../../releases/latest) (Windows, about 100 MB). It runs on its own; there is nothing to install. For playing online over the internet, the host may also want `ONLINE.txt` and `open-firewall-port.bat` from the same release. Windows may warn that the file is from an unknown publisher: choose *More info* and then *Run anyway*.
 
 Your save is kept in `%APPDATA%\Godot\app_userdata\Era of Astra's`.
 
